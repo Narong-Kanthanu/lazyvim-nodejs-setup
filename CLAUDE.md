@@ -38,7 +38,7 @@ Each plugin module is self-contained with dependencies, lazy-loading conditions,
   - Documentation on manual trigger only (`<C-i>`)
   - Ghost text completion when AI completion disabled
   - Custom keymaps: `<C-j/k>` navigation, `<C-h/l>` doc scroll
-- **mason.lua**: Auto-installs LSP servers and tools (lua-language-server, shellcheck, shfmt, vtsls, bash-language-server, omnisharp)
+- **mason.lua**: Auto-installs LSP servers and tools (lua-language-server, shellcheck, shfmt, vtsls, bash-language-server)
 
 #### Editor Plugins (`lua/plugins/editor/`)
 

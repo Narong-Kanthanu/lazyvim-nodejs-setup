@@ -14,7 +14,6 @@ return {
       "vtsls", -- vscode tsserver.
       "bash-language-server", -- bash scripts
       "eslint-lsp", -- eslint via vscode-eslint-language-server
-      "omnisharp", -- dotnet
     },
     ui = {
       border = "rounded",
